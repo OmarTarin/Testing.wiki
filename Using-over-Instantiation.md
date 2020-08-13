@@ -1,6 +1,7 @@
 ## Create an instance
 
-```AutoMoqFixture``` inherits from Fixture and all its features => https://github.com/AutoFixture/AutoFixture/wiki/Cheat-Sheet
+```AutoMoqFixture``` inherits from [Fixture](https://github.com/AutoFixture/AutoFixture/wiki/Cheat-Sheet) and all its features and extends it with further functions
+
 Create an instance of ```AutoMoqFixture``` e.g. in your Constructor. If you want to write log messages to the test output, you must pass the instance of ITestOutputHelper.
 
 ```csharp

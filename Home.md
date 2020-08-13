@@ -14,6 +14,6 @@ Three frameworks are united.
 - Divergic.Logging.Xunit to write log messages to the test output
 
 ### Links
-https://github.com/roryprimrose/Divergic.Logging.Xunit
-https://github.com/AutoFixture/AutoFixture
-https://github.com/moq/moq4
+- https://github.com/roryprimrose/Divergic.Logging.Xunit
+- https://github.com/AutoFixture/AutoFixture
+- https://github.com/moq/moq4

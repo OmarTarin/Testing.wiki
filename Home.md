@@ -8,10 +8,12 @@ Welcome to the Testing wiki!
 - simple code maintainability
 - concentration only on the test case
 
-Three frameworks are united. 
+we combine three libraries 
 - Moq for mocking
 - AutoFixture to create object out of the box
 - Divergic.Logging.Xunit to write log messages to the test output
+
+and add something else
 
 ### Links
 - https://github.com/roryprimrose/Divergic.Logging.Xunit

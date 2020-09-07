@@ -13,7 +13,9 @@ we combine three libraries
 - AutoFixture to create object out of the box
 - Divergic.Logging.Xunit to write log messages to the test output
 
-and add something else
+and make the usability easier.
+
+Another weakness is that IServiceProvider automatically creates mocked objects like ```Mock<some class>```
 
 ### Links
 - https://github.com/roryprimrose/Divergic.Logging.Xunit

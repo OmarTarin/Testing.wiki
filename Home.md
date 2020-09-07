@@ -18,7 +18,7 @@ and make the usability easier.
 Another weakness is that IServiceProvider automatically creates mocked objects like ```Mock<some class>```
 
 There are two ways to use them
-- Using by [attribues](https://github.com/OmarTarin/Testing/wiki/Using-over-Annotation)
+- Using over [annotation](https://github.com/OmarTarin/Testing/wiki/Using-over-Annotation)
 - Using create a [instance](https://github.com/OmarTarin/Testing/wiki/Using-over-Instantiation)
 
 ### Links

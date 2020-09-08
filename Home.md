@@ -26,4 +26,4 @@ There are two ways to use them
 - https://github.com/AutoFixture/AutoFixture
 - https://github.com/moq/moq4
 
-For better understanding it will be helpful to know the following [Autofixture](https://github.com/AutoFixture/AutoFixture/wiki/Cheat-Sheet)
+For better understanding it will be helpful to know the following [Autofixture Cheat-Sheet](https://github.com/AutoFixture/AutoFixture/wiki/Cheat-Sheet)
